@@ -1,5 +1,6 @@
 This repository is used to keep track of personal learning progress of Baxter.
 
+http://sdk.rethinkrobotics.com/wiki/Foundations#Writing_Programs
 
 http://sdk.rethinkrobotics.com/
 
